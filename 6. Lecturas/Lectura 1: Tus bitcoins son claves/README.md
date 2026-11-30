@@ -1,1 +1,16 @@
+# CRIPTOMONEDAS: ¿DINERO SIN BANCOS?
+El secreto que hay detrás de Bitcoin es una tecnología llamada blockchain (cadena de bloques).  
+Imagina que 25000 ordenadores repartidos por todo el mundo tienen exactamente el mismo cuaderno de contabilidad. Cada vez que alguien envía o recibe bitcoins, la operación queda registrada en todos esos cuadernos. Si alguien quiere modificar un pago antiguo para hacer creer que nunca envió ese dinero, tendría que modificar la información de todos los ordenadores, y eso es casi imposible. Para acceder a tus criptomonedas necesitas unas claves especiales privadas (12 palabras). Si las olvidas perderás el dinero para siempre. Nadie puede simplemente enviarte una contraseña nueva. Existe otro peligro: ¿qué ocurre si alguien roba tu clave privada? Podría acceder a tu monedero y enviar tus criptomonedas al monedero de otra persona. ¡No hay forma de cancelar el pago ni recuperar el dinero!
+
+### El hombre que olvidó la contraseña de 7.002 bitcoins
+En 2021, su fortuna llegó a valorarse en unos 240 millones de dólares. En 2011, Stefan recibió 7.002 bitcoins como pago por realizar un vídeo explicando qué era Bitcoin. Guardó las claves de acceso a sus bitcoins en un pequeño dispositivo USB cifrado llamado IronKey. Para abrirlo necesitaba una contraseña. El problema fue que perdió el papel donde la había apuntado y no conseguía recordarla. El dispositivo permitía introducir la contraseña incorrecta solamente diez veces. Después, bloquearía definitivamente su contenido. Cuando se hizo pública su historia, ya había cometido ocho errores. ¡Solo le quedaban dos intentos!
+
+### El hombre que tiró a la basura un disco duro con 8.000 bitcoins
+En 2009, James Howells consiguió bitcoins cuando todavía eran muy poco conocidos y valían muy poco dinero. Guardó las claves de acceso a sus bitcoins en el disco duro de un ordenador portátil. En 2013, mientras limpiaba su casa, el disco duro terminó por error en una bolsa de basura. La bolsa acabó en un enorme vertedero de Newport, en Gales. Cuando se dio cuenta de lo que había ocurrido, intentó recuperar el disco duro. Desde entonces ha intentado conseguir permiso para buscarlo entre toneladas de basura. Sin embargo, las autoridades locales se han opuesto a la excavación. El problema es que, aunque sus bitcoins siguen registrados en la blockchain, sin las claves del disco duro no puede acceder a ellos. ¡Es como tener un tesoro enterrado y no disponer de la llave del cofre!
+
+### El hombre que perdió 800 bitcoins al formatear un ordenador
+Gabriel Abed tenía guardadas las claves de acceso a unos 800 bitcoins en un ordenador. En 2011, pidió a un compañero que formateara el ordenador para solucionar unos problemas técnicos. Nadie había guardado una copia de seguridad de las claves. Al formatear el equipo, las claves desaparecieron y Abed perdió el acceso a sus bitcoins.
+
+### El robo de 1,7 millones de dólares fotografiando una contraseña
+Un hombre consiguió entrar en el domicilio de otra persona y fotografió en secreto un papel donde estaba escrita la frase de recuperación de su monedero de criptomonedas. Esa frase funcionaba como una llave maestra: permitía acceder al dinero. Al día siguiente, utilizó la información para robar aproximadamente 1,7 millones de dólares en criptomonedas. El ladrón terminó reconociendo los hechos ante la justicia.
 
