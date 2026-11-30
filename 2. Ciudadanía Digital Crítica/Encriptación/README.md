@@ -23,3 +23,31 @@ Aunque no lo veamos, usamos el cifrado AES constantemente:
 
 • Al guardar archivos protegidos en la nube o en un disco duro.
 
+## Cifrado RSA m
+El cifrado RSA es uno de los sistemas de seguridad más importantes de internet, llamado así por las iniciales de sus tres creadores. A diferencia de otros métodos, está pensado para poder enviar información secreta de forma segura entre dos personas que nunca antes se habían puesto de acuerdo en una contraseña.
+
+**Características principales:**
+
+• Es un cifrado asimétrico: Esta es su mayor diferencia. En lugar de usar una sola clave, utiliza una pareja de claves diferentes pero conectadas matemáticamente entre sí.
+
+• Clave pública y clave privada:
+
+  • La clave pública se comparte con todo el mundo y sirve solo para cerrar (cifrar) el mensaje.
+	
+  • La clave privada es secreta, solo la tiene el dueño y es la única que sirve para abrir (descifrar) ese mensaje.
+
+**¿Cómo protege los datos?**
+Se basa en un problema matemático muy fácil de hacer hacia adelante, pero casi imposible de resolver al revés: multiplicar dos números primos gigantescos.
+Para entenderlo fácil, funciona como un buzón de correos: cualquier persona puede meter una carta por la ranura usando tu clave pública, pero una vez dentro, nadie puede sacarla excepto tú, que eres el único que tiene la llave de la puerta (clave privada).
+
+**Ejemplos en nuestro día a día:**
+Aunque es más lento que el cifrado AES, el RSA es fundamental para iniciar conexiones seguras:
+
+• Navegación web segura (HTTPS): Cuando entras en la web de tu banco, RSA protege el intercambio inicial de datos.
+
+• Firmas digitales y DNI electrónico: Sirve para demostrar que un documento oficial lo has firmado tú realmente y nadie lo ha modificado.
+
+• Correo electrónico seguro: Para enviar correos cifrados que solo el destinatario pueda leer.
+
+• Criptomonedas: Para proteger las carteras digitales y autorizar transferencias.
+
