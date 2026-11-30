@@ -23,6 +23,10 @@ Aunque no lo veamos, usamos el cifrado AES constantemente:
 
 • Al guardar archivos protegidos en la nube o en un disco duro.
 
+**La práctica que realizamos fue muy sencilla. Básicamente, nos juntamos en parejas y decidimos una contraseña. A partir de ahí, nos compartíamos la encriptación que generaba el programa y la descifrábamos con la contraseña elegida**
+
+Aquí podemos ver la página web que utilizamos para esta práctica: [Pincha aquí](https://cifraronline.com)
+
 ## Cifrado RSA 
 El cifrado RSA es uno de los sistemas de seguridad más importantes de internet, llamado así por las iniciales de sus tres creadores. A diferencia de otros métodos, está pensado para poder enviar información secreta de forma segura entre dos personas que nunca antes se habían puesto de acuerdo en una contraseña.
 
@@ -51,6 +55,8 @@ Aunque es más lento que el cifrado AES, el RSA es fundamental para iniciar cone
 
 • Criptomonedas: Para proteger las carteras digitales y autorizar transferencias.
 
+Aquí podemos ver la página web que utilizamos para esta práctica: [Pincha aquí](https://0x0bee.com/es-ES/tools/rsa)
+
 ## Cifrado HASH
 A diferencia del cifrado AES o RSA, el Hash no sirve para ocultar mensajes y volverlos a leer después, sino para crear una "huella digital" única de cualquier archivo o texto. Su objetivo principal es comprobar que los datos son auténticos y que nadie los ha modificado por el camino.
 
@@ -73,4 +79,5 @@ Aunque no nos demos cuenta, el hash nos protege constantemente:
 
 • Blockchain y criptomonedas: Es la base que une los bloques de información para que nadie pueda falsificar transacciones.
 
+Aquí podemos ver la página web que utilizamos para encriptar diferentes textos, no hicimos práctica como tal: [Pincha aquí](https://hashes.com/es/generate/hash)
 
