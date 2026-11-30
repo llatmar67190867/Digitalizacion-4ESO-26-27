@@ -55,6 +55,8 @@ Aunque es más lento que el cifrado AES, el RSA es fundamental para iniciar cone
 
 • Criptomonedas: Para proteger las carteras digitales y autorizar transferencias.
 
+**Básicamente, aquí hicimos lo básico. Generamos una clave pública y otra privada. La pública la compartimos con la clase, y un compañero nos compartía una contraseña cifrándola con la clave pública. Posteriormente, nosotros desciframos esa clave, y a partir de ahí, empezamos a mandarnos mensajes a través del cifrado AES, el anterior.**
+
 Aquí podemos ver la página web que utilizamos para esta práctica: [Pincha aquí](https://0x0bee.com/es-ES/tools/rsa)
 
 ## Cifrado HASH
@@ -78,6 +80,8 @@ Aunque no nos demos cuenta, el hash nos protege constantemente:
 • Descarga de archivos: Sirve para comprobar que un programa o documento que te has descargado de internet no tiene virus ni se ha dañado durante la descarga.
 
 • Blockchain y criptomonedas: Es la base que une los bloques de información para que nadie pueda falsificar transacciones.
+
+**Con las funciones HASH, no realizamos ninguna práctica, únicamente utilizamos la página conjuntando con la explicación del profesor en la clase**
 
 Aquí podemos ver la página web que utilizamos para encriptar diferentes textos, no hicimos práctica como tal: [Pincha aquí](https://hashes.com/es/generate/hash)
 
