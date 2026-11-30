@@ -28,7 +28,7 @@ Ahora, pasamos a los tipos de preguntas que podemos tener en el cuestionario, ju
 | `Fecha` | Se introduce una fecha (día, mes y año) | <img src="Imágenes/FECHA.png" width="500" height="500" /> |
 | `Archivo` | Sube un archivo, como una imagen, un modelo 3D, etc, con un máximo de tamaño que escoja el creador del formulario | <img src="Imágenes/ARCHIVO.png" width="500" height="500" /> |
 | `Calificación` | Se califica algo en cuestión, mediante estrellas | <img src="Imágenes/ESTRELLAS.png" width="500" height="500" /> |
-| `Clave de respuestas` | Aquí se muestra la respuesta o respuestas correctas de la pregunta en cuestión | <img src="Imágenes/CR1" width="500" height="500" /> <img src="Imágenes/CR2" width="500" height="500" /> |
+| `Clave de respuestas` | Aquí se muestra la respuesta o respuestas correctas de la pregunta en cuestión | <img src="Imágenes/CR1.png" width="500" height="500" /> <img src="Imágenes/CR2.png" width="500" height="500" /> |
 
 ## Resultado Final
 Para aplicar lo aprendido con los formularios, debimos buscar información sobre criptomonedas, sesgo en la IA, la obsolescencia programada y certificados digitales, y realizar un cuestionario basado en lo que hayamos buscado sobre el tema. Posteriormente, ese cuestionario tuvimos que enviarlo a dos compañeros para que respondieran a él. Se puede acceder a mi cuetionario a través de este enlace: [Pincha aquí](https://docs.google.com/forms/d/e/1FAIpQLSeTCvfY1GH-JzSVPtE6VGhxreGg_6O4PVM_Nyh3NsfnP7cSEA/viewform?usp=dialog)
