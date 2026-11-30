@@ -20,15 +20,15 @@ Ahora, pasamos a los tipos de preguntas que podemos tener en el cuestionario, ju
 
 | Tipo de pregunta | Función | Ejemplo en el formulario |
 | --- | --- | ---|  
-| `Varias opciones` | Se muestran varias opciones, pero solo uno se selecciona y solo una es la correcta | <img src="Imágenes/OPCIONES.png" width="300" height="300" /> |
-| `Casillas` | Se seleccionan una o varias respuestas, y puede haber una o varias respuestas correctas | <img src="Imágenes/CASILLAS.png" width="300" height="300" /> |
-| `Desplegables` | Lo mismo que "Varias opciones", pero solo que se despliega | <img src="Imágenes/DESPLEGABLES.png" width="300" height="300" /> |
-| `Párrafo` | Se escribe un texto largo | <img src="Imágenes/PARRAFO.png" width="300" height="300" /> |
-| `Respuesta corta` | Se escribe un texto largo, autocorregible | <img src="Imágenes/RESPUESTA CORTA.png" width="300" height="300" /> |
-| `Fecha` | Se introduce una fecha (día, mes y año) | <img src="Imágenes/FECHA.png" width="300" height="300" /> |
-| `Archivo` | Sube un archivo, como una imagen, un modelo 3D, etc, con un máximo de tamaño que escoja el creador del formulario | <img src="Imágenes/ARCHIVO.png" width="300" height="300" /> |
-| `Calificación` | Se califica algo en cuestión, mediante estrellas | <img src="Imágenes/ESTRELLAS.png" width="300" height="300" /> |
-| `Clave de respuestas` | Aquí se muestra la respuesta o respuestas correctas de la pregunta en cuestión | <img src="Imágenes/CR1" width="300" height="300" /> <img src="Imágenes/CR2" width="300" height="300" /> |
+| `Varias opciones` | Se muestran varias opciones, pero solo uno se selecciona y solo una es la correcta | <img src="Imágenes/OPCIONES.png" width="500" height="500" /> |
+| `Casillas` | Se seleccionan una o varias respuestas, y puede haber una o varias respuestas correctas | <img src="Imágenes/CASILLAS.png" width="500" height="500" /> |
+| `Desplegables` | Lo mismo que "Varias opciones", pero solo que se despliega | <img src="Imágenes/DEPLEGABLES.png" width="500" height="500" /> |
+| `Párrafo` | Se escribe un texto largo | <img src="Imágenes/PARRAFO.png" width="500" height="500" /> |
+| `Respuesta corta` | Se escribe un texto largo, autocorregible | <img src="Imágenes/RESPUESTA CORTA.png" width="500" height="500" /> |
+| `Fecha` | Se introduce una fecha (día, mes y año) | <img src="Imágenes/FECHA.png" width="500" height="500" /> |
+| `Archivo` | Sube un archivo, como una imagen, un modelo 3D, etc, con un máximo de tamaño que escoja el creador del formulario | <img src="Imágenes/ARCHIVO.png" width="500" height="500" /> |
+| `Calificación` | Se califica algo en cuestión, mediante estrellas | <img src="Imágenes/ESTRELLAS.png" width="500" height="500" /> |
+| `Clave de respuestas` | Aquí se muestra la respuesta o respuestas correctas de la pregunta en cuestión | <img src="Imágenes/CR1" width="500" height="500" /> <img src="Imágenes/CR2" width="500" height="500" /> |
 
 ## Resultado Final
 Para aplicar lo aprendido con los formularios, debimos buscar información sobre criptomonedas, sesgo en la IA, la obsolescencia programada y certificados digitales, y realizar un cuestionario basado en lo que hayamos buscado sobre el tema. Posteriormente, ese cuestionario tuvimos que enviarlo a dos compañeros para que respondieran a él. Se puede acceder a mi cuetionario a través de este enlace: [Pincha aquí](https://docs.google.com/forms/d/e/1FAIpQLSeTCvfY1GH-JzSVPtE6VGhxreGg_6O4PVM_Nyh3NsfnP7cSEA/viewform?usp=dialog)
