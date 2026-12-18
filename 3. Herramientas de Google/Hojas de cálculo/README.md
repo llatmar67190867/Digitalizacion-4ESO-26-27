@@ -3,4 +3,14 @@ En este apartado de mi cuaderno, voy a proceder a explicar las Hojas de Cálculo
 
 ## Herramientas utilizadas
 
+| Opción | Utilidad |
+| --- | --- |
+| `---` | --- |
+| `---` | --- |
+| `---` | --- |
+| `---` | --- |
+| `---` | --- |
+| `---` | --- |
+| `---` | --- |
+
 ## Resultado final
